@@ -113,3 +113,6 @@ body,button,input,textarea,select{
 .category-card .cartoon-icon{aspect-ratio:1.42/1;background-position:center 52%}
 .resource-art.cartoon-art{background-position:center 53%}
 @media(max-width:540px){.category-card .cartoon-icon{aspect-ratio:1.3/1}}
+
+/* Topic metadata stays searchable; hide the long topic-chip strip. */
+.topic-filter{display:none!important}
