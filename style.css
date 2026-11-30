@@ -6,3 +6,57 @@
 @media(max-width:800px){.sidebar{transform:translateX(-100%);transition:transform .2s;box-shadow:0 5px 40px #193f3b33;width:255px}.sidebar.mobile-open{transform:translateX(0)}.mobile-overlay{display:block;position:fixed;inset:0;background:#173f3560;z-index:29}.main{margin-left:0}.mobile-menu{display:flex!important}.topbar{height:64px;padding:0 16px;gap:9px}.top-title{display:none}.search{width:auto;flex:1}.top-add{padding:10px 12px}.content{padding:18px 16px 0}.hero{min-height:231px;padding:23px}.hero h1{font-size:34px;letter-spacing:-1.4px}.hero-text{max-width:64%}.hero-visual{width:40%}.grade-card,.category-card{min-height:67px}.row-heading>span{font-size:12px}.row-heading h2,.library h2{font-size:20px}}
 @media(max-width:490px){.hero{padding:21px;min-height:auto}.hero-visual{display:none}.hero-text{max-width:100%}.hero h1{font-size:32px}.hero p{font-size:14px}.top-add span{display:none}.top-add{padding:10px}.content{padding:13px 12px 0}.grade-grid,.category-grid{gap:8px}.grade-card{gap:7px}.grade-card small{white-space:normal}.category-card b{font-size:13px}.resource-grid{grid-template-columns:1fr;gap:14px}.art-wrap{height:155px}.row-heading{align-items:flex-start}.row-heading>span{text-align:right;max-width:40%}.row-heading h2{font-size:18px}.library h2{font-size:21px}.footer{flex-direction:column;align-items:flex-start}.modal-backdrop{padding:10px}.modal-head{padding:17px}.form-body,.detail-body{padding:15px 17px}.modal-actions{padding:13px 17px}.form-grid{grid-template-columns:1fr}.comic-panels,.infographic-preview{grid-template-columns:1fr}.comic-panel{min-height:125px}.spacer{display:none}.modal-actions .primary,.modal-actions .outline{font-size:12px;padding:10px}.toast{right:12px;left:12px;bottom:12px}}
 .topic-filter{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 19px}.topic-filter>span{font-weight:700;font-size:14px;color:#667c72;margin-right:4px}.topic-filter button{background:white;border:1px solid #dce7e1;border-radius:20px;padding:7px 14px;font-size:14px;color:#385e51}.topic-filter button.chosen{background:#227967;color:white;border-color:#227967}.publish-banner{display:flex;align-items:center;gap:12px;background:#fff6de;border:1px solid #ebd9ae;border-radius:12px;color:#705d37;padding:14px;margin-bottom:16px}.publish-banner div{flex:1}.publish-banner b{font-size:16px}.publish-banner p{font-size:14px;margin-top:3px}.footer-export{display:inline-flex;align-items:center;gap:7px;color:#337c69;font-size:13px;font-weight:700;padding:5px}.hero{min-height:252px}.resource-info p{font-size:14px}.category-card b{font-size:14px}.card-footer span{font-size:12px}.notice{line-height:1.5}@media(max-width:650px){.publish-banner{flex-wrap:wrap}.publish-banner .primary{width:100%}.topic-filter button{font-size:13px;padding:6px 10px}}
+
+/* QazaqTil Lab — classroom storybook background refresh.
+   Content, menus and resource controls are intentionally unchanged. */
+body{
+  background:
+    radial-gradient(ellipse at 100% 0%,rgba(253,222,144,.15),transparent 45%),
+    radial-gradient(ellipse at 0% 100%,rgba(138,213,188,.18),transparent 42%),
+    #f7faf8;
+  background-attachment:fixed;
+}
+.hero{
+  min-height:320px;
+  padding:38px 35px;
+  background-color:#edf9f1;
+  background-image:
+    linear-gradient(90deg,rgba(242,251,244,.96) 0%,rgba(242,251,244,.91) 36%,rgba(242,251,244,.72) 44%,rgba(242,251,244,.08) 59%,transparent 73%),
+    url("./hero-story.webp");
+  background-position:center,center 53%;
+  background-size:cover,cover;
+  background-repeat:no-repeat;
+  border:1px solid #cce6db;
+  box-shadow:0 7px 28px rgba(26,93,75,.08);
+  border-radius:22px;
+}
+.hero-text{max-width:51%}
+.hero-visual{display:none!important}
+.hero h1{color:#183f35;text-shadow:0 1px 0 rgba(255,255,255,.5)}
+.hero p{color:#355e50;max-width:495px}
+.hero-btn{box-shadow:0 4px 15px rgba(38,94,72,.13)}
+@media(max-width:1080px){
+  .hero{min-height:285px;background-position:center,63% center}
+  .hero-text{max-width:57%}
+  .hero h1{font-size:34px}
+}
+@media(max-width:800px){
+  .hero{padding:25px;min-height:265px;background-position:center,67% center}
+  .hero-text{max-width:61%}
+}
+@media(max-width:540px){
+  .hero{
+    padding:22px 20px 177px;
+    min-height:390px;
+    align-items:flex-start;
+    background-image:
+      linear-gradient(180deg,#f2fbf4 0%,#f2fbf4 40%,rgba(242,251,244,.96) 50%,rgba(242,251,244,.2) 67%,rgba(242,251,244,0) 80%),
+      url("./hero-story.webp");
+    background-position:center,92% bottom;
+    background-size:cover,auto 210px;
+  }
+  .hero-text{max-width:100%}
+  .hero h1{font-size:33px}
+  .hero p{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
