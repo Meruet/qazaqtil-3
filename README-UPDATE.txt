@@ -1,0 +1,1 @@
+ZIP-ті ашып, materials.js пен materials/ ішіндегі жаңа файлдарды GitHub репозиторийіне жүктеңіз. materials.js файлын ауыстырыңыз. Бұрыннан бар materials/ файлдарын жоймаңыз. Commit changes басыңыз. Өзгерістер кейін GitHub Pages сайтында жарияланады.
